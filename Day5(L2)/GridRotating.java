@@ -3,7 +3,6 @@ package Day5(L2);
 import java.util.*;
 
 public class GridRotating {
-
     public void rotate(int[][] matrix) {
         int n = matrix.length;
         // converting row to column , column to row => transpose
@@ -28,7 +27,6 @@ public class GridRotating {
             }
         }
     }
-
     public static void main(String args[]) {
 
     }
